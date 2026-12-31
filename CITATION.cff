@@ -1,0 +1,43 @@
+# ============================================================
+# CITATION.cff (How to cite this project)
+# ============================================================
+
+# REQ.UNIVERSAL: Professional open projects SHOULD include this file.
+# USAGE: See https://citation-file-format.github.io/ for details.
+
+cff-version: "1.2.0"
+message: "If you use this work, please cite it using the metadata in this file."
+type: software
+
+title: "pup-shape"
+
+# Set version and date-released to match latest git tag or release.
+version: "0.1.0"
+date-released: "2026-12-30"
+
+authors:
+  - family-names: Case
+    given-names: Denise M.
+    orcid: "https://orcid.org/0000-0001-6165-7389"
+    affiliation: "Northwest Missouri State University, School of Computer Science and Information Systems, Maryville, MO, USA"
+
+repository-code: "https://github.com/pup-pack/pup-shape"
+url: "https://github.com/pup-pack/pup-shape"
+
+license: MIT
+
+abstract: >
+  Command-line tool for showing how a project is organized
+  while omitting generated, cached, and temporary content.
+
+keywords:
+  - project-structure
+  - directory-listing
+  - python-projects
+  - developer-tooling
+  - command-line-tool
+  - python
+  - uvx
+  - automation
+  - software-quality
+  - software-architecture
